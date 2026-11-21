@@ -185,6 +185,14 @@ void app_main(void)
     */
     sd_card_configure_wrapper();
 
+    FitConvert_Init(FIT_TRUE);
+
+    uint8_t major = (FIT_PROTOCOL_VERSION & FIT_PROTOCOL_VERSION_MAJOR_MASK) >> FIT_PROTOCOL_VERSION_MAJOR_SHIFT;
+    uint8_t minor = (FIT_PROTOCOL_VERSION & FIT_PROTOCOL_VERSION_MINOR_MASK);
+
+    ESP_LOGI("FIT_TEST", "Garmin FIT SDK initialized (Protocol v%d.%d, Profile v%d)",
+             major, minor, FIT_PROFILE_VERSION);
+
     ESP_LOGI("HEAP", "sdcard init heap free block: %lu bytes, Largest block: %lu bytes",
              (unsigned long)esp_get_free_internal_heap_size(),
              (unsigned long)heap_caps_get_largest_free_block(MALLOC_CAP_INTERNAL | MALLOC_CAP_8BIT));

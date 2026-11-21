@@ -1,0 +1,11 @@
+Command: cmake -G Ninja -B /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/simonque/.espressif/python_env/idf6.1_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger
+CMake Error at /home/simonque/Documents/code/esp-idf/tools/cmake/build.cmake:383 (message):
+  Failed to resolve component 'garmin_fit_sdk' required by component 'main':
+  component not registered.
+Call Stack (most recent call first):
+  /home/simonque/Documents/code/esp-idf/tools/cmake/build.cmake:427 (__build_resolve_and_add_req)
+  /home/simonque/Documents/code/esp-idf/tools/cmake/build.cmake:751 (__build_expand_requirements)
+  /home/simonque/Documents/code/esp-idf/tools/cmake/project.cmake:742 (idf_build_process)
+  CMakeLists.txt:6 (project)
+
+

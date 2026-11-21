@@ -1,0 +1,27 @@
+Command: cmake -G Ninja -B /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/simonque/.espressif/python_env/idf6.1_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger
+-- Component directory /home/simonque/Documents/code/esp-idf/components/idf_test does not contain a CMakeLists.txt file. No component will be added
+-- Component directory /home/simonque/Documents/code/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- Building ESP-IDF components for target esp32
+NOTICE: 
+Following dependencies have new versions available:
+Dependency "esp-idf-lib/esp_idf_lib_helpers": "1.4.0" -> "1.4.2"
+Dependency "esp-idf-lib/i2cdev": "2.1.2" -> "2.2.2"
+Dependency "esp-idf-lib/mpu6050": "2.1.9" -> "2.1.11"
+Dependency "espressif/button": "4.2.0" -> "4.2.3"
+Dependency "espressif/cmake_utilities": "1.1.1" -> "1.4.1"
+Consider running "idf.py update-dependencies" to update your lock file.
+NOTICE: Processing 9 dependencies:
+NOTICE: [1/9] esp-idf-lib/esp_idf_lib_helpers (1.4.0)
+NOTICE: [2/9] esp-idf-lib/i2cdev (2.1.2)
+NOTICE: [3/9] esp-idf-lib/mpu6050 (2.1.9)
+NOTICE: [4/9] espressif/button (4.2.0)
+NOTICE: [5/9] espressif/cmake_utilities (1.1.1)
+NOTICE: [6/9] espressif/esp-dsp (1.8.2)
+NOTICE: [7/9] espressif/esp_health (0.1.0)
+NOTICE: [8/9] joltwallet/littlefs (1.22.1)
+NOTICE: [9/9] idf (6.1.0)
+-- i2cdev: ESP-IDF v6.1 detected, using new i2c_master driver
+-- i2cdev: Compiling with new I2C master driver (i2cdev.c)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- Configuring incomplete, errors occurred!

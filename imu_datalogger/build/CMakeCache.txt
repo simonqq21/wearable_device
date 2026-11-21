@@ -576,7 +576,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=164
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=165
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -641,8 +641,10 @@ _Python3_Compiler_REASON_FAILURE:INTERNAL=
 _Python3_Development_REASON_FAILURE:INTERNAL=
 _Python3_EXECUTABLE:INTERNAL=/home/simonque/.espressif/python_env/idf6.1_py3.12_env/bin/python
 //Python3 Properties
-_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;12;3;32;64;;;abi3;/usr/lib/python3.12;/home/simonque/.espressif/python_env/idf6.1_py3.12_env/lib/python3.12;/home/simonque/.espressif/python_env/idf6.1_py3.12_env/lib/python3.12/site-packages;/home/simonque/.espressif/python_env/idf6.1_py3.12_env/lib/python3.12/site-packages
+_Python3_INTERPRETER_PROPERTIES:INTERNAL=Python;3;12;3;64;;;abi3;/usr/lib/python3.12;/home/simonque/.espressif/python_env/idf6.1_py3.12_env/lib/python3.12;/home/simonque/.espressif/python_env/idf6.1_py3.12_env/lib/python3.12/site-packages;/home/simonque/.espressif/python_env/idf6.1_py3.12_env/lib/python3.12/site-packages
 _Python3_INTERPRETER_SIGNATURE:INTERNAL=598ea062f49e45e23e3c5a8715294626
+//Interpreter reason failure
+_Python3_Interpreter_REASON_FAILURE:INTERNAL=
 //NumPy reason failure
 _Python3_NumPy_REASON_FAILURE:INTERNAL=
 

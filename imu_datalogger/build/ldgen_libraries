@@ -213,3 +213,4 @@
 /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger/build/esp-idf/espressif__button/libespressif__button.a
 /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger/build/esp-idf/espressif__esp-dsp/libespressif__esp-dsp.a
 /home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger/build/esp-idf/joltwallet__littlefs/libjoltwallet__littlefs.a
+/home/simonque/Documents/code/esp-idf-projects/wearable_device/imu_datalogger/build/esp-idf/garmin_fit_sdk/libgarmin_fit_sdk.a

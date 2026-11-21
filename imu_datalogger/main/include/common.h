@@ -34,6 +34,14 @@
 #include "config.h"
 #include "pins.h"
 
+#include "fit_config.h"
+#include "fit_convert.h"
+#include "fit_crc.h"
+#include "fit_product.h"
+#include "fit_example.h"
+#include "fit_include.h"
+#include "fit.h"
+
 /* IMU task notification queue values */
 typedef enum
 {
