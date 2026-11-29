@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "SGM2212")(type "KiCad")(uri "/home/simonque/Downloads/kicad/ul_SGM2212-3-3XKC3G-TR/KiCADv6/2026-11-29_12-57-16.kicad_sym")(options "")(descr ""))
+  (lib (name "LESD5D5")(type "KiCad")(uri "/home/simonque/Downloads/kicad/ul_LESD5D5-0CT1G/KiCADv6/2026-11-29_14-36-24.kicad_sym")(options "")(descr ""))
+)

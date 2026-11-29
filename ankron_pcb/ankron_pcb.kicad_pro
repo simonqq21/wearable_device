@@ -613,6 +613,26 @@
     [
       "862b39f5-5dd5-4870-ab38-15dfa047bb36",
       "Root"
+    ],
+    [
+      "9bb89b17-b8f9-4632-9f72-a538b47dbcf6",
+      "ankron_sd_card"
+    ],
+    [
+      "7612cda1-e04e-4dc8-b99f-65fee64d9f39",
+      "ankron_sensors"
+    ],
+    [
+      "7d06005c-9553-4b51-9616-05300dbb8976",
+      "ankron_UI"
+    ],
+    [
+      "bca990b2-c201-41e5-83de-6c12c8c14df6",
+      "ankron_haptics"
+    ],
+    [
+      "ba847e71-bf89-4793-9903-9346fa6ba8d0",
+      "ankron_battery_charge"
     ]
   ],
   "text_variables": {}
