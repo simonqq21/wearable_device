@@ -1404,7 +1404,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "011dc821-ea5f-4691-b5d8-86961ba94cd5")
-		(property "Reference" "R31"
+		(property "Reference" "R10"
 			(at 88.9 100.076 90)
 			(effects
 				(font
@@ -1420,7 +1420,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 88.9 104.648 90)
 			(effects
 				(font
@@ -1456,7 +1456,7 @@
 		(instances
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "R31")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -1472,7 +1472,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "029bbcaf-8075-41b8-a795-92feeb5c7ca8")
-		(property "Reference" "R8"
+		(property "Reference" "R7"
 			(at 66.04 78.7399 0)
 			(effects
 				(font
@@ -1490,7 +1490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 61.722 80.01 90)
 			(effects
 				(font
@@ -1526,7 +1526,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "R8")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -1542,7 +1542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4751e10f-8ffb-48cb-9a3a-dcef331fc233")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR016"
 			(at 124.46 132.08 0)
 			(effects
 				(font
@@ -1592,7 +1592,7 @@
 		(instances
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "#PWR011")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -1608,7 +1608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66e6d55d-99e0-4082-9a2c-4677481dc18a")
-		(property "Reference" "R4"
+		(property "Reference" "R9"
 			(at 83.82 78.7399 0)
 			(effects
 				(font
@@ -1626,7 +1626,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 79.502 80.01 90)
 			(effects
 				(font
@@ -1662,7 +1662,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "R4")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -1678,7 +1678,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75365d51-28c7-4638-9c08-19324a67bceb")
-		(property "Reference" "R3"
+		(property "Reference" "R8"
 			(at 74.93 78.7399 0)
 			(effects
 				(font
@@ -1696,7 +1696,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 70.612 80.01 90)
 			(effects
 				(font
@@ -1732,7 +1732,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "R3")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -1747,7 +1747,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "76df5d52-99f8-47db-837e-b8cfc40d78d8")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR015"
 			(at 43.18 92.71 0)
 			(effects
 				(font
@@ -1797,7 +1797,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "#PWR013")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -1813,7 +1813,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88e64388-b241-4fd6-ba81-eb097cc4909d")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 92.71 78.7399 0)
 			(effects
 				(font
@@ -1831,7 +1831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 88.392 80.01 90)
 			(effects
 				(font
@@ -1867,7 +1867,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -1882,7 +1882,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "89123b85-3164-4c75-accf-fc8290af3b1f")
-		(property "Reference" "C11"
+		(property "Reference" "C14"
 			(at 56.642 72.644 90)
 			(effects
 				(font
@@ -1900,7 +1900,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 48.5648 74.93 0)
 			(effects
 				(font
@@ -1936,7 +1936,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "C11")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -1951,7 +1951,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "895be928-2d9b-4588-bef5-130f74e15aed")
-		(property "Reference" "C12"
+		(property "Reference" "C13"
 			(at 43.942 72.644 90)
 			(effects
 				(font
@@ -1969,7 +1969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 35.8648 74.93 0)
 			(effects
 				(font
@@ -2005,7 +2005,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "C12")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -2021,7 +2021,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b879f7eb-4b1d-4202-9737-db82b7cf3234")
-		(property "Reference" "J1"
+		(property "Reference" "J3"
 			(at 150.495 81.28 0)
 			(effects
 				(font
@@ -2037,7 +2037,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5"
 			(at 201.93 85.09 0)
 			(effects
 				(font
@@ -2100,7 +2100,7 @@
 		(instances
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "J1")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -2116,7 +2116,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c19272d9-19af-4bde-b654-11490f83e522")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR017"
 			(at 170.18 132.08 0)
 			(effects
 				(font
@@ -2166,7 +2166,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "#PWR05")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -2182,7 +2182,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dbdae0c7-e8d6-4360-93bc-1404525e8fa8")
-		(property "Reference" "R1"
+		(property "Reference" "R12"
 			(at 101.6 78.7399 0)
 			(effects
 				(font
@@ -2200,7 +2200,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 97.282 80.01 90)
 			(effects
 				(font
@@ -2236,7 +2236,7 @@
 		(instances
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/9bb89b17-b8f9-4632-9f72-a538b47dbcf6"
-					(reference "R1")
+					(reference "R12")
 					(unit 1)
 				)
 			)

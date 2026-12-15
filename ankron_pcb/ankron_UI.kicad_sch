@@ -815,7 +815,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx58-2LFS"
 			(at 147.32 90.17 0)
 			(effects
 				(font
@@ -883,7 +883,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 194.31 80.01 0)
 			(effects
 				(font
@@ -941,7 +941,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40b896e8-b3d9-432e-a1c7-d2032d15753a")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR023"
 			(at 68.58 111.76 0)
 			(effects
 				(font
@@ -991,7 +991,7 @@
 		(instances
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/7d06005c-9553-4b51-9616-05300dbb8976"
-					(reference "#PWR021")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -1007,7 +1007,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6113667a-3b24-4cbd-b6fb-20c4c1d3b9a8")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR025"
 			(at 156.21 111.76 0)
 			(effects
 				(font
@@ -1057,7 +1057,7 @@
 		(instances
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/7d06005c-9553-4b51-9616-05300dbb8976"
-					(reference "#PWR037")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -1073,7 +1073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6ce5ee9-da10-4a55-acf3-b20f6af38c6b")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR024"
 			(at 111.76 111.76 0)
 			(effects
 				(font
@@ -1123,7 +1123,7 @@
 		(instances
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/7d06005c-9553-4b51-9616-05300dbb8976"
-					(reference "#PWR022")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -1154,7 +1154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
 			(at 102.87 90.17 0)
 			(effects
 				(font
@@ -1221,7 +1221,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_PTS125Sx43PSMTR"
 			(at 59.69 90.17 0)
 			(effects
 				(font
