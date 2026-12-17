@@ -2010,6 +2010,286 @@
 			)
 		)
 	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 201.93 80.01) (xy 201.93 113.03) (xy 147.32 113.03) (xy 144.78 110.49) (xy 144.78 72.39) (xy 146.05 71.12)
+				(xy 179.07 71.12) (xy 185.42 77.47) (xy 199.39 77.47)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 0293f430-368d-4fde-a451-8fea9a58f084)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 140.97 39.37) (xy 140.97 130.81) (xy 8.89 130.81) (xy 3.81 125.73) (xy 3.81 55.88) (xy 20.32 39.37)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 479478e4-1ca3-42b8-aa90-bbb276e5f5c6)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 81.28 80.01) (xy 81.28 111.76) (xy 16.51 111.76) (xy 16.51 68.58) (xy 17.78 67.31) (xy 33.02 67.31)
+				(xy 45.72 80.01)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 5207dd64-fd77-4abb-b9a2-486cf7a04fae)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 215.9 80.01) (xy 215.9 111.76) (xy 261.62 111.76) (xy 265.43 107.95) (xy 265.43 69.85) (xy 240.03 69.85)
+				(xy 229.87 80.01)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 6b2014f9-c66d-4c04-b157-3b9f87dce7b7)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 143.51 39.37) (xy 143.51 124.46) (xy 264.16 124.46) (xy 271.78 116.84) (xy 271.78 45.72) (xy 265.43 39.37)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 832f2d1d-d651-460d-9a0e-2380306ee22d)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
+				(xy 85.09 80.01) (xy 85.09 111.76) (xy 134.62 111.76) (xy 135.89 110.49) (xy 135.89 67.31) (xy 135.89 68.58)
+				(xy 133.35 71.12) (xy 109.22 71.12) (xy 107.95 72.39) (xy 107.95 80.01)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid d2f6d6da-1fde-4029-82ae-dcd63e0231d0)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 46.99 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c7142ae-38bc-4c96-9f16-f425a22d03ec")
+		(property "Netclass" ""
+			(at -285.75 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Component Class" "haptics_ch1"
+			(at 47.6885 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 247.65 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1da9b15e-10ec-4ce6-8475-db96cc3ce085")
+		(property "Netclass" ""
+			(at -85.09 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Component Class" "haptics_ch4"
+			(at 248.3485 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 90.17 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35d6a8b7-e346-4b03-86de-76e283d7042d")
+		(property "Netclass" ""
+			(at -209.55 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Component Class" "haptics_channels_1_2"
+			(at 90.8685 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 165.1 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "489b68cf-1b8e-4b7d-97b7-fbf6f92a1425")
+		(property "Netclass" ""
+			(at -134.62 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Component Class" "haptics_channels_3_4"
+			(at 165.7985 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 118.11 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "557ba560-fc72-453e-9ff5-ac4aeeed63de")
+		(property "Netclass" ""
+			(at -29.21 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Component Class" "haptics_ch2"
+			(at 118.8085 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 166.37 71.12 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6252745c-b957-49df-b659-cfaf163f2def")
+		(property "Netclass" ""
+			(at -166.37 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Component Class" "haptics_ch3"
+			(at 167.0685 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 52.07 96.52 180)
@@ -2072,6 +2352,12 @@
 			(uuid "df26335d-e7a1-4ef2-b792-027b2b96b901")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R18")
@@ -2140,6 +2426,12 @@
 			(uuid "e5517943-86a2-407d-a497-45ebcaf18373")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R21")
@@ -2212,6 +2504,12 @@
 			(uuid "01b8e754-99ac-4def-a4e1-595b5ff0bde8")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "D?")
+					(unit 1)
+				)
+			)
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "D3")
@@ -2278,6 +2576,12 @@
 			(uuid "670c25e7-07d6-481a-9c84-304535c88e18")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "#PWR028")
@@ -2345,6 +2649,12 @@
 			(uuid "b3b505d1-9db7-4b2f-aa03-28e5b449b47b")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "#PWR029")
@@ -2372,7 +2682,7 @@
 			)
 		)
 		(property "Value" "SI2302CDS-T1-BE3"
-			(at 67.31 88.8999 0)
+			(at 55.88 93.218 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2419,6 +2729,12 @@
 			(uuid "a227d866-7ef4-4579-85cc-7e8810e1f735")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "U?")
+					(unit 1)
+				)
+			)
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "U7")
@@ -2487,6 +2803,12 @@
 			(uuid "60e01ae8-0d97-4413-90c2-759c6ee0025f")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "M?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "M4")
@@ -2562,6 +2884,12 @@
 			(uuid "51cfb582-3e72-410a-af11-858d614ba642")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "U?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "U10")
@@ -2634,6 +2962,12 @@
 			(uuid "791b47a1-d29c-4c00-9416-fbf3bf3b8b12")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "D?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "D4")
@@ -2703,6 +3037,12 @@
 			(uuid "c1f46ccd-ff95-4929-ad8b-de3d8edc5b2a")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R20")
@@ -2772,6 +3112,12 @@
 			(uuid "61f70f1d-7163-425c-a573-157f1ace3b50")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R24")
@@ -2842,6 +3188,12 @@
 			(uuid "0cafbf8c-67df-4e90-af71-42c758d8c943")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R22")
@@ -2909,6 +3261,12 @@
 			(uuid "02bfe910-2500-4625-b96b-a2c5ccd4888e")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "#PWR027")
@@ -2977,6 +3335,12 @@
 			(uuid "c89020cb-abb0-4f91-903f-e8b47a9efe9c")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R17")
@@ -3045,6 +3409,12 @@
 			(uuid "a1857586-acc0-4f0e-bd13-cb2d2129cf3f")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "M?")
+					(unit 1)
+				)
+			)
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "M1")
@@ -3113,6 +3483,12 @@
 			(uuid "e83f5825-e116-43bb-b331-0de823626ce3")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "M?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "M3")
@@ -3184,6 +3560,12 @@
 			(uuid "f6473ca7-dd49-4a9f-8460-bfdca569c401")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R23")
@@ -3252,6 +3634,12 @@
 			(uuid "d9f754a8-f018-49a2-9b76-75897abdcc47")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "M?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "M2")
@@ -3318,6 +3706,12 @@
 			(uuid "f556512f-9203-4ef6-b23f-283e3b4b520d")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "#PWR?")
+					(unit 1)
+				)
+			)
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "#PWR026")
@@ -3392,6 +3786,12 @@
 			(uuid "76550310-99d4-4b2c-be3b-259e4908c16d")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "U?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "U9")
@@ -3463,6 +3863,12 @@
 			(uuid "631a72ab-fd17-4728-9de4-13a997cb2e22")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "R?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "R19")
@@ -3491,7 +3897,7 @@
 			)
 		)
 		(property "Value" "SI2302CDS-T1-BE3"
-			(at 102.108 94.488 0)
+			(at 109.982 94.234 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -3538,6 +3944,12 @@
 			(uuid "311d0caf-5764-4d8c-a3f8-96a1930a1b88")
 		)
 		(instances
+			(project "ankron_haptics"
+				(path "/520c3359-e83c-44d0-8fde-e3581a541668"
+					(reference "U?")
+					(unit 1)
+				)
+			)
 			(project "ankron_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36/bca990b2-c201-41e5-83de-6c12c8c14df6"
 					(reference "U8")
@@ -3546,4 +3958,10 @@
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
