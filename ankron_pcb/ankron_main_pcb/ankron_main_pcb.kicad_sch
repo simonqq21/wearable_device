@@ -2836,184 +2836,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:TLV70018_SOT23-5"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -3.81 5.715 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TLV70018_SOT23-5"
-				(at 0 5.715 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 8.255 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv700.pdf"
-				(at 0 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "200mA Low Dropout Voltage Regulator, Fixed Output 1.8V, SOT-23-5"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "200mA LDO Regulator Fixed Positive"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TLV70018_SOT23-5_0_1"
-				(rectangle
-					(start -5.08 4.445)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TLV70018_SOT23-5_1_1"
-				(pin power_in line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SGM2212:SGM2212-3.3XKC3G_TR"
 			(pin_names
 				(offset 0.254)
@@ -3505,22 +3327,10 @@
 		(uuid "5645b0ff-4955-461a-abaa-adc6070f69dc")
 	)
 	(junction
-		(at 81.28 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f1d77a0-6701-4d4d-96cf-ed9fab5bd3c4")
-	)
-	(junction
 		(at 259.08 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76b4e919-9880-4c85-8510-f2e65a186fb0")
-	)
-	(junction
-		(at 54.61 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76ea4290-8a05-4d4a-bb84-e458f312dd0c")
 	)
 	(junction
 		(at 210.82 25.4)
@@ -3545,12 +3355,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9460ec81-c60e-47c9-b98b-d3734a8af92d")
-	)
-	(junction
-		(at 46.99 153.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "afb6fef5-f633-4d69-9064-5361d3d6f9bd")
 	)
 	(junction
 		(at 71.12 59.69)
@@ -3634,16 +3438,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 153.67) (xy 54.61 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0463377c-cebe-4d30-861f-7775679f8dea")
-	)
-	(wire
-		(pts
 			(xy 90.17 82.55) (xy 90.17 109.22)
 		)
 		(stroke
@@ -3681,16 +3475,6 @@
 			(type default)
 		)
 		(uuid "087357a6-abe2-4ab5-bdf4-dfc1399be34a")
-	)
-	(wire
-		(pts
-			(xy 54.61 153.67) (xy 57.15 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0889eab2-81ce-4a27-b487-be5c28675152")
 	)
 	(wire
 		(pts
@@ -3774,16 +3558,6 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 153.67) (xy 81.28 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a76aa2e-441f-44f8-9fc0-4b40106d4989")
-	)
-	(wire
-		(pts
 			(xy 252.73 92.71) (xy 256.54 92.71)
 		)
 		(stroke
@@ -3801,16 +3575,6 @@
 			(type default)
 		)
 		(uuid "1d2df883-48c6-440f-be2b-0328cafe302d")
-	)
-	(wire
-		(pts
-			(xy 57.15 156.21) (xy 54.61 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ef9fe4b-c8e8-4f44-9946-477f65c61bea")
 	)
 	(wire
 		(pts
@@ -3954,16 +3718,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 165.1) (xy 81.28 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f0a6a30-fb8b-4180-8010-11e30670e434")
-	)
-	(wire
-		(pts
 			(xy 25.4 123.19) (xy 33.02 123.19)
 		)
 		(stroke
@@ -3981,16 +3735,6 @@
 			(type default)
 		)
 		(uuid "4013f495-4573-4266-be58-026201620794")
-	)
-	(wire
-		(pts
-			(xy 81.28 153.67) (xy 81.28 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40390e6c-dedb-4ebc-ae47-9fbcf1d2bdd9")
 	)
 	(wire
 		(pts
@@ -4051,16 +3795,6 @@
 			(type default)
 		)
 		(uuid "49f16715-e424-410b-8750-b74e5cb959f8")
-	)
-	(wire
-		(pts
-			(xy 54.61 156.21) (xy 54.61 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bb3632f-293e-426d-a17d-89f1a9a69a27")
 	)
 	(wire
 		(pts
@@ -4404,16 +4138,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 165.1) (xy 46.99 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ea503f9-ef9f-4977-84d3-38927080faa6")
-	)
-	(wire
-		(pts
 			(xy 252.73 62.23) (xy 256.54 62.23)
 		)
 		(stroke
@@ -4634,16 +4358,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 153.67) (xy 46.99 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd9475e3-2d57-4df8-99fc-b200d3f9967e")
-	)
-	(wire
-		(pts
 			(xy 223.52 36.83) (xy 223.52 40.64)
 		)
 		(stroke
@@ -4671,16 +4385,6 @@
 			(type default)
 		)
 		(uuid "c8e38d86-a084-45d1-9120-240011cf6b62")
-	)
-	(wire
-		(pts
-			(xy 81.28 153.67) (xy 87.63 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c99c971e-e400-4f1b-a2d0-7ca9020916a0")
 	)
 	(wire
 		(pts
@@ -4791,16 +4495,6 @@
 			(type default)
 		)
 		(uuid "d63b64ef-2c1f-4b1f-b4bf-0c51731a0573")
-	)
-	(wire
-		(pts
-			(xy 41.91 153.67) (xy 46.99 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d954f206-11ab-4ec9-8665-b307a4610552")
 	)
 	(wire
 		(pts
@@ -4931,16 +4625,6 @@
 			(type default)
 		)
 		(uuid "ed083cc3-ae83-49d2-963b-e92c35ec5b3e")
-	)
-	(wire
-		(pts
-			(xy 64.77 163.83) (xy 64.77 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed8b1d7f-6d68-42af-b57a-d41023306edc")
 	)
 	(wire
 		(pts
@@ -5528,28 +5212,6 @@
 			)
 		)
 	)
-	(global_label "VLATCH"
-		(shape input)
-		(at 41.91 153.67 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "833ce32d-1cc9-4658-aba1-1e0787d4617c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.1514 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "LSM6DS3_INT1"
 		(shape input)
 		(at 218.44 92.71 180)
@@ -5761,28 +5423,6 @@
 		(uuid "bb0aa3b7-7e4c-430c-a29c-d7f754b6d8ec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 266.9637 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "VCC_1V8"
-		(shape input)
-		(at 87.63 153.67 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bc2ef1dc-6c63-4bdd-83ca-a4690bae7f0b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.719 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6348,75 +5988,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 46.99 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2c806959-c55a-44d6-82e3-ddce43504bc5")
-		(property "Reference" "C1"
-			(at 39.878 167.386 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 42.418 167.386 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 47.9552 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 46.99 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 46.99 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "abb59498-428c-4af0-91fa-41f0ff66c249")
-		)
-		(pin "1"
-			(uuid "0fb3261a-0e3e-4665-bfb7-b38e55715734")
-		)
-		(instances
-			(project "ankron_pcb"
-				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "RF_Module:ESP32-S3-WROOM-1")
 		(at 237.49 80.01 0)
 		(unit 1)
@@ -6629,7 +6200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 125.73 156.21 0)
 			(effects
 				(font
@@ -6672,72 +6243,6 @@
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 64.77 167.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d9eb909-22c6-4e04-b653-bf1ae7c4a869")
-		(property "Reference" "#PWR03"
-			(at 64.77 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 64.77 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 64.77 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 64.77 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 64.77 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7b400fd8-da65-4b7e-aa2f-258a249f7b9d")
-		)
-		(instances
-			(project "ankron_pcb"
-				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7234,75 +6739,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 81.28 161.29 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7b6cd2b0-7a76-4306-88a6-77250b5fb8eb")
-		(property "Reference" "C4"
-			(at 74.168 167.386 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1uF"
-			(at 76.708 167.386 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 82.2452 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 81.28 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 81.28 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "f38479c4-599a-4354-8392-f3b9dd3cd4d5")
-		)
-		(pin "1"
-			(uuid "042d5159-673a-46b0-aa6b-ad3baffaa6ed")
-		)
-		(instances
-			(project "ankron_pcb"
-				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
-					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 33.02 97.79 0)
 		(unit 1)
@@ -7544,72 +6980,6 @@
 			(project ""
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 46.99 167.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "905074a1-07ac-40d7-8ad8-2867a37e8c2f")
-		(property "Reference" "#PWR02"
-			(at 46.99 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 46.99 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 46.99 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aa492777-a96b-476e-9e9f-d3d81631d23e")
-		)
-		(instances
-			(project "ankron_pcb"
-				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -8091,72 +7461,6 @@
 			(project "prototype_1"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 81.28 167.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bbc09d1b-67db-486d-8e40-25c5a36aa84a")
-		(property "Reference" "#PWR06"
-			(at 81.28 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 81.28 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 81.28 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 81.28 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 81.28 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "03d382c3-4bdf-43af-aa98-4c6a9fdd2700")
-		)
-		(instances
-			(project "ankron_pcb"
-				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
-					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8711,84 +8015,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:TLV70018_SOT23-5")
-		(at 64.77 156.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ecb81afe-d162-448e-8a00-59b8e23c33bd")
-		(property "Reference" "U2"
-			(at 64.77 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TLV70018_SOT23-5"
-			(at 64.77 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 64.77 147.955 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlv700.pdf"
-			(at 64.77 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "200mA Low Dropout Voltage Regulator, Fixed Output 1.8V, SOT-23-5"
-			(at 64.77 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2f701cdb-ec03-4f37-8bd4-734ff20368de")
-		)
-		(pin "2"
-			(uuid "12bf06f5-9671-4457-b2dd-98e70f8aea38")
-		)
-		(pin "3"
-			(uuid "b8ac12b9-1de3-43ee-8f3a-e404e9d69239")
-		)
-		(pin "5"
-			(uuid "aa0a2d37-a550-43bf-8d3b-d787e9c0d58c")
-		)
-		(pin "4"
-			(uuid "c54ad321-3be9-4276-9e16-5bb5c371986a")
-		)
-		(instances
-			(project "ankron_pcb"
-				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
-					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
 		(at 90.17 54.61 90)
 		(unit 1)
@@ -9104,7 +8330,7 @@
 			)
 		)
 		(instances
-			(project "ankron_pcb"
+			(project "ankron_main_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(page "3")
 				)
@@ -9146,7 +8372,7 @@
 			)
 		)
 		(instances
-			(project "ankron_pcb"
+			(project "ankron_main_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(page "4")
 				)
@@ -9188,7 +8414,7 @@
 			)
 		)
 		(instances
-			(project "ankron_pcb"
+			(project "ankron_main_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(page "2")
 				)
@@ -9230,7 +8456,7 @@
 			)
 		)
 		(instances
-			(project "ankron_pcb"
+			(project "ankron_main_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(page "6")
 				)
@@ -9272,7 +8498,7 @@
 			)
 		)
 		(instances
-			(project "ankron_pcb"
+			(project "ankron_main_pcb"
 				(path "/862b39f5-5dd5-4870-ab38-15dfa047bb36"
 					(page "5")
 				)
